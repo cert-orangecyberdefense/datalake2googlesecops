@@ -1,0 +1,28 @@
+[project]
+name = "OrangeCyberdefenseDatalakeCTI"
+version = "1.0"
+description = "This package provides a seamless integration with Orange Cyberdefense Datalake cyber threat intelligence platform. For support, contact: cti-ops@orangecyberdefense.com"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "datalake-scripts==3.1.1",
+]
+
+[[project.authors]]
+name = "Datalake team"
+email = "cti-ops@orangecyberdefense.com"
+
+[dependency-groups]
+dev = [
+    "pytest-json-report>=1.5.0",
+    "pytest>=8.3.5",
+    "soar-sdk",
+    "tipcommon",
+]
+
+[tool.uv.sources]
+soar-sdk = { git = "https://github.com/chronicle/soar-sdk.git" }
+tipcommon = { path = "../../../../../packages/tipcommon/whls/TIPCommon-2.4.8-py3-none-any.whl" }
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true

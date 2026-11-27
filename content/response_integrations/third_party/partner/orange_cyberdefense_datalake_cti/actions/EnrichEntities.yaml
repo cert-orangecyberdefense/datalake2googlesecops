@@ -1,0 +1,17 @@
+name: Enrich Entities
+description: Look up entities in Orange Cyberdefense Datalake and enrich them if found.
+integration_identifier: OrangeCyberdefenseDatalakeCTI
+parameters:
+-   name: Flag Suspicious Entities
+    default_value: 'true'
+    type: boolean
+    description: If enabled, mark entities as suspicious when their highest Datalake
+        risk score is equal to or above the integration's Suspicious Score Threshold.
+    is_mandatory: false
+dynamic_results_metadata:
+-   result_example_path: resources/EnrichEntities_JsonResult_example.json
+    result_name: JsonResult
+    show_result: true
+default_result_value: ''
+creator: Admin
+script_result_name: ScriptResult

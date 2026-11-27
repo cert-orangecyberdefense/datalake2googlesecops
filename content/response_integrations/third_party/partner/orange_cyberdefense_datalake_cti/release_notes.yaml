@@ -1,0 +1,8 @@
+- description: New Integration Added - Orange Cyberdefense Datalake CTI.
+  version: 1.0
+  item_name: OrangeCyberdefenseDatalakeCTI
+  item_type: Integration
+  publish_time: '2026-11-27'
+  ticket_number: ''
+  new: true
+  regressive: false

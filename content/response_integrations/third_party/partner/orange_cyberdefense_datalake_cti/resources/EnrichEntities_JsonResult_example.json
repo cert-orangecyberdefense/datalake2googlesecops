@@ -1,0 +1,340 @@
+[
+  {
+    "Entity": "https://us-cert.cisa.gov/ncas/alerts/TA18-275A",
+    "EntityResult": {
+      "access_permission": true,
+      "atom_value": "https://us-cert.cisa.gov/ncas/alerts/TA18-275A",
+      "hashkey": "0e95556b8ea89917d57645748e479b07",
+      "search_phrase": "https://us-cert.cisa.gov/ncas/alerts/TA18-275A",
+      "threat_details": {
+        "atom_type": "url",
+        "content": {
+          "url_content": {
+            "atom_value": "https://us-cert.cisa.gov/ncas/alerts/TA18-275A",
+            "url": "https://us-cert.cisa.gov/ncas/alerts/TA18-275A"
+          }
+        },
+        "first_seen": "2021-01-19T22:48:37Z",
+        "hashkey": "0e95556b8ea89917d57645748e479b07",
+        "href_graph": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats/0e95556b8ea89917d57645748e479b07/graph/",
+        "href_history": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats-history/0e95556b8ea89917d57645748e479b07/",
+        "href_threat": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats/0e95556b8ea89917d57645748e479b07/",
+        "last_updated": "2021-03-06T17:00:05Z",
+        "last_updated_by_source": "2021-01-23T17:00:05Z",
+        "max_depth": 0,
+        "min_depth": 0,
+        "scores": [
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "ddos"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "fraud"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "hack"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "leak"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "malware"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "phishing"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "scam"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "scan"
+          },
+          {
+            "score": {
+              "risk": 0,
+              "risk_without_sightings": 0
+            },
+            "threat_type": "spam"
+          }
+        ],
+        "sighting_sources": [],
+        "sources": [
+          {
+            "count": 2,
+            "first_seen": "2021-01-19T22:48:37Z",
+            "last_updated": "2021-01-23T17:00:05Z",
+            "max_depth": 0,
+            "min_depth": 0,
+            "source_id": "undisclosed"
+          }
+        ],
+        "system_first_seen": "2021-01-19T22:48:37Z",
+        "system_last_updated": "2021-01-23T17:00:05Z",
+        "tags": [],
+        "whitelist_sources": [
+          {
+            "matching_patterns": [
+              {
+                "description": "",
+                "first_seen": "1970-01-01T00:00:00Z",
+                "pattern": "^https?://us-cert\\.cisa\\.gov([/?#].*)?$"
+              }
+            ],
+            "source_id": "ocd_whitelist"
+          }
+        ]
+      },
+      "threat_found": true
+    }
+  },
+  {
+    "Entity": "exchange-svr.pheli.org",
+    "EntityResult": {
+      "access_permission": true,
+      "atom_value": "exchange-svr.pheli.org",
+      "hashkey": "1ced7721685d04375b131a86525ec284",
+      "search_phrase": "exchange-svr.pheli.org",
+      "threat_details": {
+        "atom_type": "domain",
+        "content": {
+          "domain_content": {
+            "atom_value": "exchange-svr.pheli.org",
+            "domain": "exchange-svr.pheli.org",
+            "tld": "org"
+          }
+        },
+        "first_seen": "2026-11-24T05:31:58Z",
+        "hashkey": "1ced7721685d04375b131a86525ec284",
+        "href_graph": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats/1ced7721685d04375b131a86525ec284/graph/",
+        "href_history": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats-history/1ced7721685d04375b131a86525ec284/",
+        "href_threat": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats/1ced7721685d04375b131a86525ec284/",
+        "last_updated": "2026-11-27T05:31:58Z",
+        "last_updated_by_source": "2026-11-24T05:31:58Z",
+        "max_depth": 1,
+        "min_depth": 0,
+        "scores": [
+          {
+            "score": {
+              "risk": 90,
+              "risk_without_sightings": 90
+            },
+            "threat_type": "phishing"
+          }
+        ],
+        "sighting_sources": [],
+        "sources": [
+          {
+            "count": 2,
+            "first_seen": "2026-11-24T05:31:58Z",
+            "last_updated": "2026-11-24T05:31:58Z",
+            "max_depth": 1,
+            "min_depth": 0,
+            "source_id": "url_parser_lookup"
+          },
+          {
+            "count": 1,
+            "first_seen": "2026-11-24T05:31:58Z",
+            "last_updated": "2026-11-24T05:31:58Z",
+            "source_id": "urlscan_pro"
+          }
+        ],
+        "system_first_seen": "2026-11-24T06:23:18Z",
+        "system_last_updated": "2026-11-24T06:23:59Z",
+        "tags": [],
+        "whitelist_sources": []
+      },
+      "threat_found": true
+    }
+  },
+  {
+    "Entity": "206.187.200.156",
+    "EntityResult": {
+      "access_permission": true,
+      "atom_value": "206.187.200.156",
+      "hashkey": "4cfcdb900fdb0efc4032dc15a38197cc",
+      "search_phrase": "206.187.200.156",
+      "threat_details": {
+        "atom_type": "ip",
+        "content": {
+          "ip_content": {
+            "atom_value": "206.187.200.156",
+            "ip_address": "206.187.200.156",
+            "ip_version": 4
+          }
+        },
+        "first_seen": "2026-11-26T13:20:24Z",
+        "hashkey": "4cfcdb900fdb0efc4032dc15a38197cc",
+        "href_graph": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats/4cfcdb900fdb0efc4032dc15a38197cc/graph/",
+        "href_history": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats-history/4cfcdb900fdb0efc4032dc15a38197cc/",
+        "href_threat": "https://datalake.cert.orangecyberdefense.com/api/v3/mrti/threats/4cfcdb900fdb0efc4032dc15a38197cc/",
+        "last_updated": "2026-11-26T13:20:24Z",
+        "last_updated_by_source": "2026-11-26T13:20:24Z",
+        "max_depth": 0,
+        "metadata": {
+          "ocd_peerpressure": {
+            "banner_hash": "c7c4853c7014dc659422dca98e72ab57d77e6363",
+            "datasource": "modat",
+            "destination_port": 60019,
+            "family": "artex",
+            "probe_count": 1,
+            "protocol": "https",
+            "search_rule": {
+              "id": 4880,
+              "info": "Artex Product Search",
+              "search_module": "modat_service_search"
+            }
+          }
+        },
+        "min_depth": 0,
+        "scores": [
+          {
+            "score": {
+              "risk": 100,
+              "risk_without_sightings": 100
+            },
+            "threat_type": "malware"
+          }
+        ],
+        "sighting_sources": [],
+        "sources": [
+          {
+            "count": 6,
+            "first_seen": "2026-11-26T13:20:24Z",
+            "last_updated": "2026-11-26T13:20:24Z",
+            "max_depth": 0,
+            "min_depth": 0,
+            "source_id": "ocd_peerpressure"
+          }
+        ],
+        "system_first_seen": "2026-11-26T14:20:13Z",
+        "system_last_updated": "2026-11-27T04:29:33Z",
+        "tags": [
+          {
+            "author": {
+              "full_name": "org: Orange Cyberdefense",
+              "organization_id": 91,
+              "user_id": 783
+            },
+            "categories": [],
+            "is_removable": false,
+            "last_seen": "2026-11-26T15:18:57.410675+00:00",
+            "name": "world_watch-2294",
+            "timestamp_created": "2026-11-26T15:18:57.410672+00:00",
+            "visibility": "public"
+          },
+          {
+            "categories": [],
+            "is_removable": false,
+            "is_sighting": false,
+            "last_seen": "2026-11-26T13:20:24+00:00",
+            "name": "peerpressure",
+            "system_origin": {
+              "source": {
+                "source_id": "ocd_peerpressure",
+                "source_uses": [
+                  "internal"
+                ]
+              }
+            },
+            "timestamp_created": "2026-11-26T13:20:24+00:00"
+          },
+          {
+            "categories": [],
+            "is_removable": false,
+            "is_sighting": false,
+            "last_seen": "2026-11-26T13:20:24+00:00",
+            "name": "port:60019",
+            "system_origin": {
+              "source": {
+                "source_id": "ocd_peerpressure",
+                "source_uses": [
+                  "internal"
+                ]
+              }
+            },
+            "timestamp_created": "2026-11-26T13:20:24+00:00"
+          },
+          {
+            "categories": [
+              {
+                "id": 83233,
+                "threat_category": "Tool",
+                "threat_entity": "Artex ai",
+                "type": "tool"
+              }
+            ],
+            "is_removable": false,
+            "is_sighting": false,
+            "last_seen": "2026-11-26T13:20:24+00:00",
+            "name": "artex",
+            "system_origin": {
+              "source": {
+                "source_id": "ocd_peerpressure",
+                "source_uses": [
+                  "internal"
+                ]
+              }
+            },
+            "timestamp_created": "2026-11-26T13:20:24+00:00"
+          },
+          {
+            "categories": [
+              {
+                "id": 9967,
+                "threat_category": "OCD - Threat pattern",
+                "threat_entity": "Command and Control [C2]",
+                "type": null
+              }
+            ],
+            "is_removable": false,
+            "is_sighting": false,
+            "last_seen": "2026-11-26T13:20:24+00:00",
+            "name": "c2",
+            "system_origin": {
+              "source": {
+                "source_id": "ocd_peerpressure",
+                "source_uses": [
+                  "internal"
+                ]
+              }
+            },
+            "timestamp_created": "2026-11-26T13:20:24+00:00"
+          }
+        ],
+        "whitelist_sources": []
+      },
+      "threat_found": true
+    }
+  }
+]
