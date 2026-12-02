@@ -1,0 +1,36 @@
+identifier: OrangeCyberdefenseDatalakeCTI
+name: Orange Cyberdefense Datalake CTI
+description: "Datalake is a commercial cyber threat intelligence platform. This integration is owned by \"Orange Cyberdefense\". Support Contact: cti-ops@orangecyberdefense.com"
+parameters:
+-   name: Verify SSL
+    default_value: true
+    type: boolean
+    description: Enable SSL certificate verification for API requests.
+    is_mandatory: false
+    integration_identifier: OrangeCyberdefenseDatalakeCTI
+-   name: API Key
+    default_value: null
+    type: password
+    description: Datalake long term token.
+    is_mandatory: true
+    integration_identifier: OrangeCyberdefenseDatalakeCTI
+-   name: Datalake Environment
+    default_value: PROD
+    type: string
+    description: 'Datalake environment to use with this integration. PROD or PREPROD
+        (default: PROD).'
+    is_mandatory: true
+    integration_identifier: OrangeCyberdefenseDatalakeCTI
+-   name: Suspicious Score Threshold
+    default_value: '75'
+    type: string
+    description: Indicators whose highest Datalake risk score (0-100) is equal to
+        or above this value are considered suspicious.
+    is_mandatory: false
+    integration_identifier: OrangeCyberdefenseDatalakeCTI
+categories:
+- Security
+- Threat Intelligence
+documentation_link: https://github.com/cert-orangecyberdefense/datalake2googlesecops
+svg_logo_path: resources/logo.svg
+image_path: resources/image.png

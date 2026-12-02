@@ -1,0 +1,13 @@
+- description: |-
+    New Integration Added - Orange Cyberdefense Datalake CTI. Enrich your entities with threat intelligence from Datalake, the Orange Cyberdefense CTI platform.
+
+    Available actions:
+    - Ping: Test connectivity to Datalake.
+    - Enrich Entities: Look up IP addresses, domains, URLs and file hashes in Datalake. Found entities are enriched with Datalake_* properties (hashkey, first seen, last updated, threat entities, sources, risk scores and a link to the threat in Datalake) and a JSON result. Optionally flags entities as suspicious when their highest risk score reaches a configurable threshold.
+  version: 1.0
+  item_name: OrangeCyberdefenseDatalakeCTI
+  item_type: Integration
+  publish_time: '2026-12-02'
+  ticket_number: ''
+  new: true
+  regressive: false

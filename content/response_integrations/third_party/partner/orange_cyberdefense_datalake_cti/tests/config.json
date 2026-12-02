@@ -1,0 +1,6 @@
+{
+    "API Key": "test-api-key",
+    "Datalake Environment": "PROD",
+    "Verify SSL": true,
+    "Suspicious Score Threshold": 75
+}
